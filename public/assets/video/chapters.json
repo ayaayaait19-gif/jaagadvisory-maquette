@@ -1,0 +1,213 @@
+{
+  "duration": 121,
+  "chapters": [
+    {
+      "id": "s1",
+      "num": "01",
+      "title": "Architecture globale",
+      "subtitle": "Header 3 zones · 7 pages · Footer",
+      "pageKey": "home",
+      "start": 0,
+      "end": 15.97,
+      "cues": [
+        {
+          "start": 0.2,
+          "end": 6.08,
+          "text": "Cette vidéo explique la maquette et la structure du site JAAG Advisory."
+        },
+        {
+          "start": 6.08,
+          "end": 10.469,
+          "text": "L’interface repose sur un en-tête fixe à trois zones,"
+        },
+        {
+          "start": 10.469,
+          "end": 15.67,
+          "text": "sept pages dédiées et un pied de page unifié bleu nuit et or."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "num": "02",
+      "title": "Arborescence du site",
+      "subtitle": "7 pages + modales partagées",
+      "pageKey": "home",
+      "start": 15.52,
+      "end": 31.53,
+      "cues": [
+        {
+          "start": 15.72,
+          "end": 21.056,
+          "text": "L’arborescence regroupe sept pages reliées à la barre principale :"
+        },
+        {
+          "start": 21.056,
+          "end": 27.2,
+          "text": "Accueil, Expertise, Produits, Formation, Entreprise, Recrutement et Contact,"
+        },
+        {
+          "start": 27.2,
+          "end": 31.23,
+          "text": "enrichies par des fenêtres modales interactives."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "num": "03",
+      "title": "Page Accueil (6 blocs)",
+      "subtitle": "Hero · KPI · Logos · Défis · Solutions · Avis",
+      "pageKey": "home",
+      "start": 31.08,
+      "end": 47.5,
+      "cues": [
+        {
+          "start": 31.28,
+          "end": 36.083,
+          "text": "La page d’accueil suit une maquette en six blocs verticaux :"
+        },
+        {
+          "start": 36.083,
+          "end": 41.687,
+          "text": "bandeau héroïque, chiffres clés en quatre colonnes, logos partenaires,"
+        },
+        {
+          "start": 41.687,
+          "end": 47.2,
+          "text": "bloc défis en deux colonnes, trois cartes solutions et avis animés."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "num": "04",
+      "title": "Page Expertise (4 blocs)",
+      "subtitle": "PageHero · Photos · Dirigeants · Méthode",
+      "pageKey": "expertise",
+      "start": 47.05,
+      "end": 61.53,
+      "cues": [
+        {
+          "start": 47.25,
+          "end": 51.19,
+          "text": "La page Expertise s’organise en quatre sections :"
+        },
+        {
+          "start": 51.19,
+          "end": 56.014,
+          "text": "bannière courbée avec fil d’Ariane, double photo superposée,"
+        },
+        {
+          "start": 56.014,
+          "end": 61.23,
+          "text": "bloc dirigeants sur fond bleu nuit et méthode en trois piliers."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "num": "05",
+      "title": "Page Produits (4 blocs)",
+      "subtitle": "Filtres · Grille 2×2 · Plans · Tableau",
+      "pageKey": "produits",
+      "start": 61.08,
+      "end": 73.62,
+      "cues": [
+        {
+          "start": 61.28,
+          "end": 66.074,
+          "text": "La page Produits associe filtres par domaine et grille de quatre solutions,"
+        },
+        {
+          "start": 66.074,
+          "end": 70.677,
+          "text": "suivis de trois plans de déploiement comparés dans un tableau structuré,"
+        },
+        {
+          "start": 70.677,
+          "end": 73.32,
+          "text": "puis d’une bannière d’appel à l’action."
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "num": "06",
+      "title": "Page Formation (4 blocs)",
+      "subtitle": "Filtres · Grille 3×2 · Formats · CTA",
+      "pageKey": "formation",
+      "start": 73.17,
+      "end": 87.48,
+      "cues": [
+        {
+          "start": 73.37,
+          "end": 79.336,
+          "text": "La page Formation présente un filtrage thématique au-dessus de six parcours,"
+        },
+        {
+          "start": 79.336,
+          "end": 84.125,
+          "text": "avec programme détaillé en modale, trois formats pédagogiques"
+        },
+        {
+          "start": 84.125,
+          "end": 87.18,
+          "text": "et une bannière dédiée au sur-mesure."
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "num": "07",
+      "title": "Entreprise & Recrutement",
+      "subtitle": "Vision/Mission · Candidats · RH",
+      "pageKey": "recrutement",
+      "start": 87.03,
+      "end": 106.07,
+      "cues": [
+        {
+          "start": 87.23,
+          "end": 94.346,
+          "text": "La page Entreprise enchaîne identité, valeurs, chronologie et Vision/Mission."
+        },
+        {
+          "start": 94.346,
+          "end": 98.689,
+          "text": "La page Recrutement se divise en deux onglets :"
+        },
+        {
+          "start": 98.689,
+          "end": 105.77,
+          "text": "Espace Candidats (dépôt de CV) et Espace Entreprise (publication d’offres)."
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "num": "08",
+      "title": "Contact & Footer",
+      "subtitle": "Coordonnées · Formulaire · Vague dorée",
+      "pageKey": "contact",
+      "start": 105.62,
+      "end": 121,
+      "cues": [
+        {
+          "start": 105.82,
+          "end": 111.618,
+          "text": "Enfin, la page Contact réunit coordonnées directes, objets rapides et formulaire,"
+        },
+        {
+          "start": 111.618,
+          "end": 115.054,
+          "text": "prolongés par la carte des bureaux à Casablanca."
+        },
+        {
+          "start": 115.054,
+          "end": 120,
+          "text": "Chaque page se termine par le pied de page bleu nuit à vague dorée."
+        }
+      ]
+    }
+  ]
+}

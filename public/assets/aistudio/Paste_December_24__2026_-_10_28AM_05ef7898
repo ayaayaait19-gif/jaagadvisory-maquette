@@ -1,0 +1,458 @@
+<!-- ... existing code ... -->
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-navy/85" aria-label="Navigation principale">
+          <button type="button" data-nav="home" onclick="showPage('home')" class="nav-btn active hover:text-gold">Accueil</button>
+          <button type="button" data-nav="expertise" onclick="showPage('expertise')" class="nav-btn hover:text-gold">Expertise</button>
+          <button type="button" data-nav="produits" onclick="showPage('produits')" class="nav-btn hover:text-gold">Produits</button>
+          <button type="button" data-nav="formation" onclick="showPage('formation')" class="nav-btn hover:text-gold">Formation</button>
+          <button type="button" onclick="showPage('expertise', 'our-people')" class="nav-btn hover:text-gold">Entreprise</button>
+          <button type="button" onclick="showToast('Consultez nos offres à contact@jaag-advisory.com')" class="nav-btn hover:text-gold">Recrutement</button>
+          <button type="button" onclick="openContactModal()" class="nav-btn hover:text-gold">Contacter</button>
+        </nav>
+
+        <!-- Right CTA & Mobile Menu Button -->
+<!-- ... existing code ... -->
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobileMenu" class="hidden lg:hidden pb-5 pt-2 border-t border-slate-100">
+        <div class="flex flex-col space-y-1 text-sm font-medium text-navy">
+          <button type="button" data-mobile-nav="home" onclick="showPage('home')" class="text-left px-3.5 py-2.5 rounded-xl bg-gold-soft border-l-4 border-gold font-semibold">Accueil</button>
+          <button type="button" data-mobile-nav="expertise" onclick="showPage('expertise')" class="text-left px-3.5 py-2.5 rounded-xl hover:bg-surface">Expertise</button>
+          <button type="button" data-mobile-nav="produits" onclick="showPage('produits')" class="text-left px-3.5 py-2.5 rounded-xl hover:bg-surface">Produits</button>
+          <button type="button" data-mobile-nav="formation" onclick="showPage('formation')" class="text-left px-3.5 py-2.5 rounded-xl hover:bg-surface">Formation</button>
+          <button type="button" onclick="showPage('expertise', 'our-people')" class="text-left px-3.5 py-2.5 rounded-xl hover:bg-surface">Entreprise</button>
+          <button type="button" onclick="closeMobileMenu(); showToast('Consultez nos offres à contact@jaag-advisory.com');" class="text-left px-3.5 py-2.5 rounded-xl hover:bg-surface">Recrutement</button>
+          <button type="button" onclick="closeMobileMenu(); openContactModal();" class="text-left px-3.5 py-2.5 rounded-xl hover:bg-surface">Contacter</button>
+<!-- ... existing code ... -->
+          <button type="button" onclick="openContactModal('Démonstration Produits')" class="shrink-0 px-8 py-3.5 rounded-full bg-gold hover:bg-gold-hover text-navy font-bold text-sm sm:text-base shadow-lg transition-all">
+            Demander une démo →
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== VIEW 4: FORMATION & ACADÉMIE JAAG ==================== -->
+  <main id="page-formation" class="page-view">
+
+    <!-- 1. Dark Curved Banner Hero -->
+    <section class="relative bg-navy text-white overflow-hidden">
+      <img
+        src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1600&q=80"
+        onerror="this.style.display='none'"
+        alt="Formation et Académie JAAG Advisory"
+        class="absolute inset-0 w-full h-full object-cover opacity-20"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/90 to-navy-light/85"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-20 sm:pt-20 sm:pb-24 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold-light">Montée en compétences</span>
+          <h1 class="font-display text-4xl sm:text-5xl font-extrabold text-white tracking-tight mt-2">Formation &amp; Académie JAAG</h1>
+          <p class="text-slate-300 text-sm sm:text-base mt-2 max-w-xl">
+            Des programmes pratiques animés par nos actuaires et experts métiers pour renforcer durablement vos équipes assurance et risque.
+          </p>
+        </div>
+        <div class="inline-flex items-center gap-2 bg-white text-navy px-5 py-2.5 rounded-full text-sm font-semibold shadow-lg self-start sm:self-auto shrink-0">
+          <button type="button" onclick="showPage('home')" class="text-slate-500 hover:text-navy transition-colors">Accueil</button>
+          <span class="text-slate-300">/</span>
+          <span class="text-gold-hover">Formation</span>
+        </div>
+      </div>
+
+      <div class="relative z-10 leading-none overflow-hidden -mb-px">
+        <svg viewBox="0 0 1440 70" class="w-full h-9 sm:h-12 lg:h-14 block" preserveAspectRatio="none">
+          <path d="M0,25 C360,80 1080,80 1440,25 L1440,70 L0,70 Z" fill="#FFFFFF" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- 2. Short Intro & Category Filter Buttons -->
+    <section class="py-16 lg:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold">Catalogue 2026 - 2027</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy mt-2">Des Formations Orientées Terrain</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed">
+            Conçues pour les actuaires, risk managers et directions techniques, nos sessions allient rigueur théorique, études de cas réels du marché marocain et international, et exercices pratiques sous Python, R ou Excel.
+          </p>
+        </div>
+
+        <div id="training-filters" class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-12">
+          <button type="button" data-tfilter="all" class="tfilter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-navy text-white border-navy shadow-sm">Toutes</button>
+          <button type="button" data-tfilter="actuariat" class="tfilter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-white text-navy border-slate-200 hover:border-gold hover:bg-gold-soft">Actuariat</button>
+          <button type="button" data-tfilter="conformite" class="tfilter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-white text-navy border-slate-200 hover:border-gold hover:bg-gold-soft">Conformité &amp; IFRS 17</button>
+          <button type="button" data-tfilter="risques" class="tfilter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-white text-navy border-slate-200 hover:border-gold hover:bg-gold-soft">Gestion des Risques</button>
+          <button type="button" data-tfilter="data" class="tfilter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-white text-navy border-slate-200 hover:border-gold hover:bg-gold-soft">Data &amp; IA</button>
+        </div>
+
+        <!-- 6 Training Course Cards Grid -->
+        <div id="trainings-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+      </div>
+    </section>
+
+    <!-- 3. Formats & Pédagogie Section -->
+    <section class="py-16 lg:py-24 bg-surface border-t border-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold">Approche Pédagogique</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy mt-2">Formats &amp; Pédagogie</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-3">Choisissez la modalité la plus adaptée à l'organisation et aux objectifs de vos équipes.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-7">
+          <article class="card-lift bg-white rounded-3xl p-8 border border-slate-200 shadow-sm text-center">
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-gold-soft border border-gold-border flex items-center justify-center text-gold mb-5">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+            </div>
+            <h3 class="font-display font-bold text-navy text-lg mb-2.5">Inter-entreprises</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Sessions planifiées à Casablanca et en distanciel réunissant des professionnels du secteur pour favoriser le partage d'expériences.</p>
+          </article>
+
+          <article class="card-lift bg-white rounded-3xl p-8 border border-slate-200 shadow-sm text-center">
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-gold-soft border border-gold-border flex items-center justify-center text-gold mb-5">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" /></svg>
+            </div>
+            <h3 class="font-display font-bold text-navy text-lg mb-2.5">Intra-entreprise sur-mesure</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Programmes entièrement personnalisés selon vos données, vos outils internes et votre calendrier dans vos locaux ou en ligne.</p>
+          </article>
+
+          <article class="card-lift bg-white rounded-3xl p-8 border border-slate-200 shadow-sm text-center">
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-gold-soft border border-gold-border flex items-center justify-center text-gold mb-5">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" /></svg>
+            </div>
+            <h3 class="font-display font-bold text-navy text-lg mb-2.5">Coaching &amp; Certification</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Accompagnement individuel ou en petit groupe avec attestation de réussite JAAG Advisory délivrée en fin de parcours.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Compact Custom Training CTA Banner -->
+    <section class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl bg-gradient-to-r from-navy via-navy-light to-navy p-10 sm:p-12 text-center lg:text-left shadow-2xl flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+          <div class="max-w-2xl">
+            <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold-light">Académie Sur-Mesure</span>
+            <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white mt-2">Besoin d'un programme sur mesure pour vos équipes ?</h2>
+            <p class="text-slate-300 text-sm sm:text-base mt-3">Co-construisons un parcours de formation adapté à vos enjeux techniques, réglementaires et opérationnels.</p>
+          </div>
+          <button type="button" onclick="openContactModal('Demande de formation sur mesure')" class="shrink-0 px-8 py-3.5 rounded-full bg-gold hover:bg-gold-hover text-navy font-bold text-sm sm:text-base shadow-lg transition-all">
+            Contacter l'Académie →
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== PERSISTENT FOOTER WITH GOLD SVG WAVE ==================== -->
+<!-- ... existing code ... -->
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-display font-bold text-white text-base mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm text-slate-300">
+            <li><button type="button" onclick="showPage('home')" class="w-full flex justify-between hover:text-gold-light transition-colors">Accueil <span>›</span></button></li>
+            <li><button type="button" onclick="showPage('expertise')" class="w-full flex justify-between hover:text-gold-light transition-colors">Expertise <span>›</span></button></li>
+            <li><button type="button" onclick="showPage('produits')" class="w-full flex justify-between hover:text-gold-light transition-colors">Produits <span>›</span></button></li>
+            <li><button type="button" onclick="showPage('formation')" class="w-full flex justify-between hover:text-gold-light transition-colors">Formation <span>›</span></button></li>
+            <li><button type="button" onclick="showPage('expertise', 'our-people')" class="w-full flex justify-between hover:text-gold-light transition-colors">Entreprise <span>›</span></button></li>
+            <li><button type="button" onclick="openContactModal()" class="w-full flex justify-between hover:text-gold-light transition-colors">Contacter <span>›</span></button></li>
+          </ul>
+        </div>
+<!-- ... existing code ... -->
+        <div class="flex flex-wrap justify-end gap-3 pt-2 border-t border-slate-100">
+          <button type="button" onclick="closeProductModal()" class="px-6 py-2.5 rounded-full border border-slate-200 text-slate-600 hover:bg-surface text-sm font-semibold">Fermer</button>
+          <button id="modalDemoBtn" type="button" class="px-7 py-2.5 rounded-full bg-gold hover:bg-gold-hover text-navy font-bold text-sm shadow-md">Demander une démo →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TRAINING SYLLABUS MODAL ==================== -->
+  <div id="trainingModal" class="site-modal bg-navy/70 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="tModalTitle">
+    <div class="bg-white rounded-3xl max-w-2xl w-full shadow-2xl overflow-hidden border border-slate-100">
+      <div class="bg-navy text-white px-6 sm:px-8 py-5 flex items-start justify-between gap-4">
+        <div>
+          <span id="tModalCategory" class="text-[11px] font-bold uppercase tracking-widest text-gold-light"></span>
+          <h3 id="tModalTitle" class="font-display text-xl sm:text-2xl font-extrabold text-white mt-0.5"></h3>
+        </div>
+        <button type="button" onclick="closeTrainingModal()" aria-label="Fermer le programme" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center shrink-0">✕</button>
+      </div>
+      <div class="p-6 sm:p-8 space-y-6 max-h-[75vh] overflow-y-auto">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+          <div class="bg-surface rounded-xl p-3 border border-slate-100">
+            <p class="text-[10px] uppercase tracking-wider text-slate-500 font-semibold">Durée</p>
+            <p id="tModalDuration" class="font-display font-bold text-navy text-xs sm:text-sm mt-1"></p>
+          </div>
+          <div class="bg-surface rounded-xl p-3 border border-slate-100">
+            <p class="text-[10px] uppercase tracking-wider text-slate-500 font-semibold">Format</p>
+            <p id="tModalFormat" class="font-display font-bold text-navy text-xs sm:text-sm mt-1"></p>
+          </div>
+          <div class="bg-surface rounded-xl p-3 border border-slate-100">
+            <p class="text-[10px] uppercase tracking-wider text-slate-500 font-semibold">Niveau</p>
+            <p id="tModalLevel" class="font-display font-bold text-navy text-xs sm:text-sm mt-1"></p>
+          </div>
+          <div class="bg-gold-soft rounded-xl p-3 border border-gold-border">
+            <p class="text-[10px] uppercase tracking-wider text-gold-hover font-semibold">Prochaine session</p>
+            <p id="tModalSession" class="font-display font-bold text-navy text-xs sm:text-sm mt-1"></p>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="font-display font-bold text-navy text-xs uppercase tracking-wider mb-2.5">Objectifs pédagogiques</h4>
+          <ul id="tModalObjectives" class="space-y-2 text-sm text-slate-700"></ul>
+        </div>
+
+        <div>
+          <h4 class="font-display font-bold text-navy text-xs uppercase tracking-wider mb-2.5">Programme détaillé (Modules)</h4>
+          <ul id="tModalSyllabus" class="space-y-2.5 text-sm text-slate-700"></ul>
+        </div>
+
+        <div class="bg-surface rounded-2xl p-4 border border-slate-100">
+          <h4 class="font-display font-bold text-navy text-xs uppercase tracking-wider mb-1">Public cible</h4>
+          <p id="tModalAudience" class="text-sm text-slate-600"></p>
+        </div>
+
+        <div class="flex flex-wrap justify-end gap-3 pt-2 border-t border-slate-100">
+          <button type="button" onclick="closeTrainingModal()" class="px-6 py-2.5 rounded-full border border-slate-200 text-slate-600 hover:bg-surface text-sm font-semibold">Fermer</button>
+          <button id="tModalEnrollBtn" type="button" class="px-7 py-2.5 rounded-full bg-gold hover:bg-gold-hover text-navy font-bold text-sm shadow-md">S'inscrire / Demander un devis →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CONTACT MODAL ==================== -->
+<!-- ... existing code ... -->
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    const pages = {
+      home: document.getElementById('page-home'),
+      expertise: document.getElementById('page-expertise'),
+      produits: document.getElementById('page-produits'),
+      formation: document.getElementById('page-formation'),
+    };
+
+    const mobileMenu = document.getElementById('mobileMenu');
+<!-- ... existing code ... -->
+    productModal.addEventListener('click', (e) => {
+      if (e.target === productModal) closeProductModal();
+    });
+
+    // Trainings Data (Formation & Académie JAAG)
+    const trainingsData = [
+      {
+        id: 'ifrs17-mastery',
+        title: 'Maîtrise de la norme IFRS 17',
+        category: 'conformite',
+        categoryLabel: 'Conformité & IFRS 17',
+        duration: '3 jours',
+        format: 'Présentiel / Distanciel',
+        level: 'Avancé',
+        nextSession: '18 – 20 Jan. 2027',
+        shortDesc: "Comprenez les mécanismes clés d'IFRS 17 (BBA, PAA, VFA), le calcul de la CSM et la réconciliation actuaire-comptable.",
+        objectives: [
+          'Maîtriser les 3 modèles de mesure : BBA, PAA et VFA',
+          'Calculer et analyser le BEL, Risk Adjustment (RA) et la CSM',
+          'Produire les états financiers et indicateurs P&L IFRS 17',
+        ],
+        syllabus: [
+          { title: 'Module 1 — Principes & Périmètre', desc: 'Regroupement des contrats, cohortes annuelles et contrats onéreux.' },
+          { title: 'Module 2 — Modèles de mesure', desc: 'Cas pratiques chiffrés sous BBA (Vie), PAA (Non-Vie) et VFA.' },
+          { title: 'Module 3 — Clôture & Reporting', desc: 'Écritures comptables, transitions et piste d’audit.' },
+        ],
+        audience: 'Actuaires, directeurs financiers, contrôleurs de gestion, auditeurs et chefs de projet IFRS 17.',
+      },
+      {
+        id: 'tarification-glm',
+        title: 'Tarification Non-Vie & GLM',
+        category: 'actuariat',
+        categoryLabel: 'Actuariat',
+        duration: '4 jours',
+        format: 'Présentiel / Distanciel',
+        level: 'Intermédiaire',
+        nextSession: '02 – 05 Fév. 2027',
+        shortDesc: 'Construisez des modèles de tarification robustes en assurance Auto et MRH grâce aux modèles linéaires généralisés (GLM).',
+        objectives: [
+          'Structurer et nettoyer les bases fréquence et coût moyen',
+          'Calibrer et valider des modèles GLM (Poisson, Gamma, Tweedie)',
+          'Intégrer l’élasticité prix et les contraintes commerciales',
+        ],
+        syllabus: [
+          { title: 'Module 1 — Données & Préparation', desc: 'Contrôle qualité, exposition au risque et traitement des sinistres graves.' },
+          { title: 'Module 2 — Modélisation GLM', desc: 'Choix des lois, sélection des variables et tests statistiques.' },
+          { title: 'Module 3 — Optimisation Tarifaire', desc: 'Zonage, crédibilité et mise en production de la grille.' },
+        ],
+        audience: 'Actuaires tarification, analystes techniques et responsables produits IARD.',
+      },
+      {
+        id: 'solvabilite2',
+        title: 'Solvabilité II & Modèle Interne',
+        category: 'risques',
+        categoryLabel: 'Gestion des Risques',
+        duration: '3 jours',
+        format: 'Présentiel',
+        level: 'Avancé',
+        nextSession: '16 – 18 Fév. 2027',
+        shortDesc: 'Approfondissez le calcul du SCR/MCR, la formule standard et les fondamentaux de conception d’un modèle interne.',
+        objectives: [
+          'Maîtriser les piliers quantitatifs et qualitatifs de Solvabilité II',
+          'Calculer le SCR par module (Marché, Souscription, Contrepartie)',
+          'Préparer les USP et évaluer la pertinence d’un modèle interne',
+        ],
+        syllabus: [
+          { title: 'Module 1 — Bilan Économique', desc: 'Valorisation des actifs, Best Estimate et Marge de Risque.' },
+          { title: 'Module 2 — Formule Standard & SCR', desc: 'Agrégation des risques, chocs et ajustements fiscaux.' },
+          { title: 'Module 3 — Modèle Interne & Gouvernance', desc: 'Validation statistique, Use Test et documentation.' },
+        ],
+        audience: 'Risk managers, actuaires prudentiels, directions financières et contrôle interne.',
+      },
+      {
+        id: 'data-science-ia',
+        title: "Data Science & IA appliquée à l'Assurance",
+        category: 'data',
+        categoryLabel: 'Data & IA',
+        duration: '5 jours',
+        format: 'Distanciel / Hybride',
+        level: 'Intermédiaire',
+        nextSession: '08 – 12 Mars 2027',
+        shortDesc: 'Déployez des algorithmes de Machine Learning (XGBoost, NLP) pour la rétention, la fraude et l’automatisation.',
+        objectives: [
+          'Appliquer Python et Scikit-Learn aux problématiques assurance',
+          'Construire des modèles de churn et de détection de fraude',
+          'Garantir l’explicabilité des modèles (SHAP) et la conformité CNDP',
+        ],
+        syllabus: [
+          { title: 'Module 1 — Fondamentaux ML', desc: 'Feature engineering, validation croisée et gestion du déséquilibre.' },
+          { title: 'Module 2 — Modèles Ensemblistes', desc: 'Random Forest, Gradient Boosting et comparaison avec GLM.' },
+          { title: 'Module 3 — IA & Mise en Production', desc: 'NLP pour sinistres, explicabilité SHAP et monitoring de dérive.' },
+        ],
+        audience: 'Actuaires, data analysts, data scientists et chefs de projet innovation.',
+      },
+      {
+        id: 'reserving-stochastique',
+        title: 'Provisionnement Stochastique & Reserving',
+        category: 'actuariat',
+        categoryLabel: 'Actuariat',
+        duration: '3 jours',
+        format: 'Présentiel / Distanciel',
+        level: 'Avancé',
+        nextSession: '23 – 25 Mars 2027',
+        shortDesc: 'Évaluez l’incertitude de vos provisions techniques Non-Vie via Chain Ladder stochastique, Mack et Bootstrap.',
+        objectives: [
+          'Comparer les méthodes déterministes et stochastiques de reserving',
+          'Quantifier la volatilité et le Risk Adjustment (IFRS 17)',
+          'Automatiser les triangles de liquidation et le back-testing',
+        ],
+        syllabus: [
+          { title: 'Module 1 — Triangles & Chain Ladder', desc: 'Hypothèses clés, traitement des valeurs aberrantes et tail factor.' },
+          { title: 'Module 2 — Méthodes Stochastiques', desc: 'Modèle de Mack, Bootstrap ODP et distributions prédictives.' },
+          { title: 'Module 3 — Applications Réglementaires', desc: 'Marge de risque, Best Estimate et sensibilités.' },
+        ],
+        audience: 'Actuaires provisionnement, réassureurs et auditeurs techniques.',
+      },
+      {
+        id: 'gouvernance-orsa',
+        title: 'Gouvernance des Risques & ORSA',
+        category: 'risques',
+        categoryLabel: 'Gestion des Risques',
+        duration: '2 jours',
+        format: 'Présentiel',
+        level: 'Débutant / Intermédiaire',
+        nextSession: '06 – 07 Avr. 2027',
+        shortDesc: 'Structurez le dispositif de gouvernance des risques, l’appétence au risque et le processus ORSA de bout en bout.',
+        objectives: [
+          'Définir la cartographie des risques et les indicateurs KRI',
+          'Rédiger un rapport ORSA aligné avec les attentes du régulateur',
+          'Intégrer les stress-tests dans la prise de décision du Conseil',
+        ],
+        syllabus: [
+          { title: 'Module 1 — Cadre de Gouvernance', desc: 'Rôles des fonctions clés et culture du risque.' },
+          { title: 'Module 2 — Processus ORSA', desc: 'Évaluation globale du besoin en solvabilité et scénarios adverses.' },
+        ],
+        audience: 'Risk managers, membres du comité d’audit, responsables conformité et actuaires.',
+      },
+    ];
+
+    const trainingsGrid = document.getElementById('trainings-grid');
+    const trainingModal = document.getElementById('trainingModal');
+
+    function renderTrainings(filter) {
+      const list = filter === 'all' ? trainingsData : trainingsData.filter((t) => t.category === filter);
+      trainingsGrid.innerHTML = list.map((t) => `
+        <article class="card-lift bg-white rounded-3xl border border-slate-200 p-7 shadow-sm flex flex-col">
+          <div class="flex items-start justify-between gap-3 mb-4">
+            <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-gold-soft text-gold-hover border border-gold-border">${t.categoryLabel}</span>
+            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-surface text-navy border border-slate-200">${t.level}</span>
+          </div>
+          <h3 class="font-display font-bold text-navy text-xl mb-2">${t.title}</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-5 flex-1">${t.shortDesc}</p>
+          <div class="grid grid-cols-2 gap-2 text-xs text-slate-600 bg-surface rounded-2xl p-3.5 border border-slate-100 mb-5">
+            <div><span class="font-semibold text-navy">Durée :</span> ${t.duration}</div>
+            <div><span class="font-semibold text-navy">Format :</span> ${t.format}</div>
+            <div class="col-span-2 pt-1 border-t border-slate-200/70"><span class="font-semibold text-navy">Prochaine session :</span> <span class="text-gold-hover font-semibold">${t.nextSession}</span></div>
+          </div>
+          <button type="button" onclick="openTrainingModal('${t.id}')" class="w-full py-3 rounded-full bg-surface hover:bg-navy text-navy hover:text-white border border-slate-200 hover:border-navy font-semibold text-sm transition-all">
+            Voir le programme →
+          </button>
+        </article>
+      `).join('');
+    }
+
+    document.querySelectorAll('.tfilter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tfilter-btn').forEach((b) => {
+          b.classList.remove('bg-navy', 'text-white', 'border-navy', 'shadow-sm');
+          b.classList.add('bg-white', 'text-navy', 'border-slate-200');
+        });
+        btn.classList.add('bg-navy', 'text-white', 'border-navy', 'shadow-sm');
+        btn.classList.remove('bg-white', 'border-slate-200');
+        renderTrainings(btn.getAttribute('data-tfilter'));
+      });
+    });
+
+    function openTrainingModal(id) {
+      const t = trainingsData.find((item) => item.id === id);
+      if (!t) return;
+      document.getElementById('tModalCategory').textContent = t.categoryLabel;
+      document.getElementById('tModalTitle').textContent = t.title;
+      document.getElementById('tModalDuration').textContent = t.duration;
+      document.getElementById('tModalFormat').textContent = t.format;
+      document.getElementById('tModalLevel').textContent = t.level;
+      document.getElementById('tModalSession').textContent = t.nextSession;
+      document.getElementById('tModalAudience').textContent = t.audience;
+      document.getElementById('tModalObjectives').innerHTML = t.objectives
+        .map((o) => `<li class="flex items-start gap-2"><span class="text-gold font-bold">✓</span><span>${o}</span></li>`)
+        .join('');
+      document.getElementById('tModalSyllabus').innerHTML = t.syllabus
+        .map((m) => `<li class="bg-surface px-4 py-3 rounded-xl border border-slate-100"><p class="font-display font-bold text-navy text-sm">${m.title}</p><p class="text-xs text-slate-600 mt-0.5">${m.desc}</p></li>`)
+        .join('');
+      document.getElementById('tModalEnrollBtn').onclick = () => {
+        closeTrainingModal();
+        openContactModal(`Inscription Formation : ${t.title}`);
+      };
+      trainingModal.classList.add('open');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeTrainingModal() {
+      trainingModal.classList.remove('open');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    trainingModal.addEventListener('click', (e) => {
+      if (e.target === trainingModal) closeTrainingModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeProductModal();
+        closeTrainingModal();
+        closeContactModal();
+      }
+    });
+
+    // Init
+    renderProducts('all');
+    renderTrainings('all');
+  </script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+1
+00:00:00,200 --> 00:00:06,080
+Cette vidéo explique la maquette et la structure du site JAAG Advisory.
+
+2
+00:00:06,080 --> 00:00:10,469
+L’interface repose sur un en-tête fixe à trois zones,
+
+3
+00:00:10,469 --> 00:00:15,670
+sept pages dédiées et un pied de page unifié bleu nuit et or.
+
+4
+00:00:15,720 --> 00:00:21,056
+L’arborescence regroupe sept pages reliées à la barre principale :
+
+5
+00:00:21,056 --> 00:00:27,200
+Accueil, Expertise, Produits, Formation, Entreprise, Recrutement et Contact,
+
+6
+00:00:27,200 --> 00:00:31,230
+enrichies par des fenêtres modales interactives.
+
+7
+00:00:31,280 --> 00:00:36,083
+La page d’accueil suit une maquette en six blocs verticaux :
+
+8
+00:00:36,083 --> 00:00:41,687
+bandeau héroïque, chiffres clés en quatre colonnes, logos partenaires,
+
+9
+00:00:41,687 --> 00:00:47,200
+bloc défis en deux colonnes, trois cartes solutions et avis animés.
+
+10
+00:00:47,250 --> 00:00:51,190
+La page Expertise s’organise en quatre sections :
+
+11
+00:00:51,190 --> 00:00:56,014
+bannière courbée avec fil d’Ariane, double photo superposée,
+
+12
+00:00:56,014 --> 00:01:01,230
+bloc dirigeants sur fond bleu nuit et méthode en trois piliers.
+
+13
+00:01:01,280 --> 00:01:06,074
+La page Produits associe filtres par domaine et grille de quatre solutions,
+
+14
+00:01:06,074 --> 00:01:10,677
+suivis de trois plans de déploiement comparés dans un tableau structuré,
+
+15
+00:01:10,677 --> 00:01:13,320
+puis d’une bannière d’appel à l’action.
+
+16
+00:01:13,370 --> 00:01:19,336
+La page Formation présente un filtrage thématique au-dessus de six parcours,
+
+17
+00:01:19,336 --> 00:01:24,125
+avec programme détaillé en modale, trois formats pédagogiques
+
+18
+00:01:24,125 --> 00:01:27,180
+et une bannière dédiée au sur-mesure.
+
+19
+00:01:27,230 --> 00:01:34,346
+La page Entreprise enchaîne identité, valeurs, chronologie et Vision/Mission.
+
+20
+00:01:34,346 --> 00:01:38,689
+La page Recrutement se divise en deux onglets :
+
+21
+00:01:38,689 --> 00:01:45,770
+Espace Candidats (dépôt de CV) et Espace Entreprise (publication d’offres).
+
+22
+00:01:45,820 --> 00:01:51,618
+Enfin, la page Contact réunit coordonnées directes, objets rapides et formulaire,
+
+23
+00:01:51,618 --> 00:01:55,054
+prolongés par la carte des bureaux à Casablanca.
+
+24
+00:01:55,054 --> 00:02:00,000
+Chaque page se termine par le pied de page bleu nuit à vague dorée.
